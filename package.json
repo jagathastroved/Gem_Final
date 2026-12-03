@@ -27,5 +27,12 @@
     "tsx": "^4.21.0",
     "typescript": "~5.8.2",
     "vite": "^6.2.3"
-  }
+  },
+  "browserslist": [
+    "> 0.5%",
+    "last 4 versions",
+    "Firefox ESR",
+    "iOS >= 12",
+    "Safari >= 12"
+  ]
 }

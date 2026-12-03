@@ -25,9 +25,10 @@ export default defineConfig(() => {
         }
       }
     ],
-    base: "/gemstone-report/",
+    base: "./",
     build: {
-      target: ['es2015', 'edge88', 'firefox78', 'chrome87', 'safari13'],
+      target: 'es2015',
+      cssTarget: 'chrome61',
     },
     resolve: {
       alias: {
